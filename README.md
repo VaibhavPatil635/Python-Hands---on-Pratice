@@ -4,11 +4,15 @@ This repository contains Python practice files created to strengthen core progra
 
 Focus Areas
 
-(a) Basic Python syntax and logic
-(b) Variables, loops, and conditional statements
-(c) Functions and modular code
-(d) Working with data structures (lists, dictionaries, tuples)
-(e) Basic data handling for analysis practice
+    (a) Basic Python syntax and logic
+    
+    (b) Variables, loops, and conditional statements
+    
+    (c) Functions and modular code
+    
+    (d) Working with data structures (lists, dictionaries, tuples)
+    
+    (e) Basic data handling for analysis practice
 
 Objective
 
